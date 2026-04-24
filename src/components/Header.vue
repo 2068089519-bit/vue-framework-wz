@@ -70,8 +70,11 @@
 
     <ul class="nav navbar-nav ml-auto">
       
-      <li class="nav-item d-md-down-none">
-        <a class="nav-link" ><Icon type="android-notifications" size="20"></Icon><span class="badge badge-pill badge-danger">5</span></a>
+      <li class="nav-item d-md-down-none notification-icon">
+        <router-link to="/messages" class="nav-link">
+          <Icon type="android-notifications" size="20"></Icon>
+          <span class="badge badge-pill badge-danger">5</span>
+        </router-link>
       </li>
 
 
@@ -84,27 +87,27 @@
         </a>
         <Dropdown-menu slot="list">
             <Dropdown-item>
-              <p class="dropdown-itemp"><Icon type="alert"></Icon>Updates<span class="badge badge-info">42</span></p>
+              <p class="dropdown-itemp"><Icon type="alert"></Icon>系统更新<span class="badge badge-info">42</span></p>
 
             
             </Dropdown-item>
             <Dropdown-item>
-              <p class="dropdown-itemp"><Icon type="chatbox-working"></Icon>Messages<span class="badge badge-success">42</span></p>
+              <p class="dropdown-itemp"><Icon type="chatbox-working"></Icon>消息通知<span class="badge badge-success">42</span></p>
 
             </Dropdown-item>
              <Dropdown-item>
-              <p class="dropdown-itemp">  <Icon type="chatbox-working"></Icon>Messages<span class="badge badge-danger">42</span></p>
+              <p class="dropdown-itemp">  <Icon type="chatbox-working"></Icon>重要消息<span class="badge badge-danger">42</span></p>
 
            </Dropdown-item>
               <Dropdown-item divided>
-              <p class="dropdown-itemp"><Icon type="android-contact"></Icon> Profile</p>
+              <p class="dropdown-itemp"><Icon type="android-contact"></Icon> 个人资料</p>
 
               </Dropdown-item>
             <Dropdown-item >
-              <p class="dropdown-itemp"><Icon type="android-settings"></Icon> Settings</p>
+              <p class="dropdown-itemp"><Icon type="android-settings"></Icon> 系统设置</p>
               </Dropdown-item>
 
-                 <Dropdown-item > <a href="" @click="Logout"  ><p  class="dropdown-itemp"><Icon type="power"></Icon>Logout</p></a></Dropdown-item>
+                 <Dropdown-item > <a href="" @click="Logout"  ><p  class="dropdown-itemp"><Icon type="power"></Icon>退出登录</p></a></Dropdown-item>
 
         </Dropdown-menu>
     </Dropdown>
