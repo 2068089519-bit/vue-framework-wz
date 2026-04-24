@@ -8,11 +8,11 @@
           <section class="color-1">
 
         <p style="z-index:1;position:relative">
-          <hover-button type="height" shap="full"> HOVER ONE</hover-button>
-          <hover-button type="height" shap="half"> HOVER TWO</hover-button>
-          <hover-button type="width"  shap="full"> HOVER THREE</hover-button>
-          <hover-button type="width"  shap="half"> HOVER FOUR</hover-button> 
-          <hover-button type="lean"  > HOVER FIVE</hover-button>  
+          <hover-button type="height" shap="full"> 悬停样式一</hover-button>
+          <hover-button type="height" shap="half"> 悬停样式二</hover-button>
+          <hover-button type="width"  shap="full"> 悬停样式三</hover-button>
+          <hover-button type="width"  shap="half"> 悬停样式四</hover-button> 
+          <hover-button type="lean"  > 悬停样式五</hover-button>  
         </p>
       </section>
 
@@ -38,8 +38,8 @@
           <section class="color-4">
 
 
-          <hover-button type="arrow"  shap="right" icon="arrow-right-c">Continue</hover-button>
-          <hover-button type="arrow"  shap="left" icon="arrow-left-c">Return</hover-button>
+          <hover-button type="arrow"  shap="right" icon="arrow-right-c">继续</hover-button>
+          <hover-button type="arrow"  shap="left" icon="arrow-left-c">返回</hover-button>
 
 
       </section>
@@ -68,16 +68,16 @@
        <section class="color-5" >
 
         <p>
-          <hover-button type="change"  shap="top" icon="ios-cart">Add to cart</hover-button>
-          <hover-button type="change"  shap="top" icon="android-delete">Delete</hover-button>
-          <hover-button type="change"  shap="top" icon="android-settings">Settings</hover-button>
+          <hover-button type="change"  shap="top" icon="ios-cart">加入购物车</hover-button>
+          <hover-button type="change"  shap="top" icon="android-delete">删除</hover-button>
+          <hover-button type="change"  shap="top" icon="android-settings">设置</hover-button>
      </p>
 
         <p>
 
-          <hover-button type="change"  shap="left" icon="ios-cart">Add to cart</hover-button>
-          <hover-button type="change"  shap="left" icon="android-delete">Delete</hover-button>
-          <hover-button type="change"  shap="left" icon="android-settings">Settings</hover-button>
+          <hover-button type="change"  shap="left" icon="ios-cart">加入购物车</hover-button>
+          <hover-button type="change"  shap="left" icon="android-delete">删除</hover-button>
+          <hover-button type="change"  shap="left" icon="android-settings">设置</hover-button>
 
 
         </p>
@@ -105,20 +105,20 @@
            <div style="" class="">
 
       <div class="wrap">
-                 <cool-hover-button type="swipe">Settings</cool-hover-button>
-                 <cool-hover-button type="swipe" shap="out"> Diagonal Swipe</cool-hover-button>
-                 <cool-hover-button type="swipe" shap="in">Double Swipe</cool-hover-button>
-                 <cool-hover-button type="close">Diagonal Close</cool-hover-button>
-                 <cool-hover-button type="zoningin">Zoning In</cool-hover-button>
-                 <cool-hover-button type="corners">4 Corners</cool-hover-button>
+                 <cool-hover-button type="swipe">设置</cool-hover-button>
+                 <cool-hover-button type="swipe" shap="out"> 对角滑动</cool-hover-button>
+                 <cool-hover-button type="swipe" shap="in">双重滑动</cool-hover-button>
+                 <cool-hover-button type="close">对角关闭</cool-hover-button>
+                 <cool-hover-button type="zoningin">区域聚焦</cool-hover-button>
+                 <cool-hover-button type="corners">四角效果</cool-hover-button>
               </div>
               <div class="wrap">
-                 <cool-hover-button type="slice">Slice</cool-hover-button>
-                 <cool-hover-button type="alternate">Alternate</cool-hover-button>
-                 <cool-hover-button type="smoosh">Smoosh</cool-hover-button>
-                 <cool-hover-button type="overlap" shap="vertical">Vertical Overlap</cool-hover-button>
-                 <cool-hover-button type="overlap" shap="horizontal">Horizontal Overlap</cool-hover-button>
-                 <cool-hover-button type="collision">Collision</cool-hover-button>
+                 <cool-hover-button type="slice">切片效果</cool-hover-button>
+                 <cool-hover-button type="alternate">交替效果</cool-hover-button>
+                 <cool-hover-button type="smoosh">平滑效果</cool-hover-button>
+                 <cool-hover-button type="overlap" shap="vertical">垂直重叠</cool-hover-button>
+                 <cool-hover-button type="overlap" shap="horizontal">水平重叠</cool-hover-button>
+                 <cool-hover-button type="collision">碰撞效果</cool-hover-button>
 
             </div>
             </div>

@@ -15,8 +15,8 @@
               <section class="panel">
                     <div class="panel-body">
                         <div class="summary">
-                            <span>yearly  income</span>
-                            <h3 class="green-txt">$ 45,600</h3>
+                            <span>年度收入</span>
+                            <h3 class="green-txt">¥ 45,600</h3>
                         </div>
                          
                         <div id="expense" class="chart-bar"> <img src="static/img/greenincome.png"></div>
@@ -29,8 +29,8 @@
                  <div class="panel-body">
                   
                         <div class="summary">
-                            <span>yearly expense</span>
-                            <h3 class="red-txt">$ 45,600</h3>
+                            <span>年度支出</span>
+                            <h3 class="red-txt">¥ 45,600</h3>
                         </div>
                         <div id="income" class="chart-bar">
                           <img src="static/img/redincome.png">
@@ -68,7 +68,7 @@
                             230
                         </div>
                          <div class="title">
-                          New Order
+                          新订单
                         </div>
                   </div>
               </div>
@@ -85,7 +85,7 @@
                             3490
                         </div>
                          <div class="title">
-                            Copy Sold
+                            销量
                         </div>
                   </div>
 
@@ -107,7 +107,7 @@
                           22014
                         </div>
                          <div class="title">
-                           Total Revenue
+                           总收入
                         </div>
                   </div>
               </div>
@@ -124,7 +124,7 @@
                             390
                         </div>
                          <div class="title">
-                             Unique Visitors
+                             独立访客
                         </div>
                   </div>
                 </div>
@@ -168,7 +168,7 @@
                       <Avatar src="http://www.jq22.com/demo/AdminEx-141217204554/images/photos/user1.png" size="large" />
                   </div>
                   <div class="staff_progress">
-                   <p> <span class="staff_name"> Jhon James </span><span> - Project Lead</span></p>
+                   <p> <span class="staff_name"> 张明 </span><span> - 项目主管</span></p>
                       <Progress :percent="85" :stroke-width="8" status="active"></Progress>
                   </div>
                 </div>
@@ -183,7 +183,7 @@
                       <Avatar src="http://www.jq22.com/demo/AdminEx-141217204554/images/photos/user2.png" size="large" />
                   </div>
                   <div class="staff_progress">
-                   <p> <span class="staff_name"> Jhon James </span><span> - Project Lead</span></p>
+                   <p> <span class="staff_name"> 张明 </span><span> - 项目主管</span></p>
                       <Progress :percent="90" :stroke-width="8" status="success"></Progress>
                   </div>
                 </div>
@@ -198,7 +198,7 @@
                       <Avatar src="http://www.jq22.com/demo/AdminEx-141217204554/images/photos/user3.png" size="large" />
                   </div>
                   <div class="staff_progress">
-                   <p> <span class="staff_name"> Hoffman Doe </span><span> - Support</span></p>
+                   <p> <span class="staff_name"> 李华 </span><span> - 技术支持</span></p>
                       <Progress :percent="10" :stroke-width="8" status="wrong"></Progress>
                   </div>
                 </div>
@@ -214,7 +214,7 @@
                       <Avatar src="http://www.jq22.com/demo/AdminEx-141217204554/images/photos/user4.png" size="large" />
                   </div>
                   <div class="staff_progress">
-                   <p> <span class="staff_name"> Jane Doe  </span><span> - Marketing</span></p>
+                   <p> <span class="staff_name"> 王芳 </span><span> - 市场营销</span></p>
                       <Progress :percent="60" :stroke-width="8" ></Progress>
                   </div>
                 </div>
@@ -245,11 +245,11 @@
        
        <div class="panel blue-box twt-info">
                         <div class="panel-body">
-                            <h3>19 Februay 2014</h3>
+                            <h3>2014年2月19日</h3>
 
-                            <p>AdminEx is new model of admin
-                            dashboard <a href="#">http://t.co/3laCVziTw4</a>
-                            4 days ago by John Doe</p>
+                            <p>这是一个新型的后台管理系统
+                            界面 <a href="#">http://t.co/3laCVziTw4</a>
+                            4天前由张三发布</p>
                         </div>
                     </div>
 
@@ -261,9 +261,9 @@
                                     <img class="thumb" src="http://www.jq22.com/demo/AdminEx-141217204554/images/photos/user2.png" alt="">
                                 </a>
                                 <div class="media-body">
-                                    <h4 class="media-heading">Mila Watson</h4>
-                                    <span>Senior UI Designer</span>
-                                    <p>I use to design websites and applications for the web.</p>
+                                    <h4 class="media-heading">李梅</h4>
+                                    <span>高级UI设计师</span>
+                                    <p>我专注于设计网站和Web应用程序。</p>
                                 </div>
                             </div>
                         </div>

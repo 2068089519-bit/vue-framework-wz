@@ -46,7 +46,7 @@ export const asyncRouterMap = [
     component: Full,
     hidden:false,
     children: [
-     {path: '/dashboard',name: 'Dashboard',icon:'speedometer',component: _import('Dashboard')},
+     {path: '/dashboard',name: '仪表盘',icon:'speedometer',component: _import('Dashboard')},
      {path: '/introduction',name: '介绍',icon:'thumbsup',component: _import('Introduction')},
      {path: '/components',name: 'component组件',redirect: '/components/buttons',icon:'bookmark',
         component: {render (c) { return c('router-view') }},
@@ -78,6 +78,7 @@ export const asyncRouterMap = [
       {path: '/tabledetail/:id',name: 'TableDetail', hidden:true, component: _import('TableDetail')},
       // {path: '/tinymce',name: 'Tinymce编辑器',icon:"android-document",component: _import('Tinymce')},
       {path: '/markdown',name: 'Markdown',icon:"android-list",component: _import('Markdown')},
+     {path: '/messages',name: '消息中心',icon:'ios-notifications',component: _import('Messages')},
       
     ]
   },
@@ -89,7 +90,7 @@ export const asyncRouterMap = [
     component: Full2,
     hidden:false,
     children: [
-     {path: '/home1/dashboard',name: 'Dashboard2',icon:'speedometer',component: _import('Dashboard2')},
+     {path: '/home1/dashboard',name: '仪表盘2',icon:'speedometer',component: _import('Dashboard2')},
      {path: '/home1/introduction',name: '介绍2',icon:'thumbsup',component: _import('Introduction')},
     
     ]
