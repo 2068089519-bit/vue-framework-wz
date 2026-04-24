@@ -6,11 +6,11 @@
            
            <div style="" class="doc-header">
 
-                        <Button>Default</Button>
-    <Button type="primary">Primary</Button>
-    <Button type="ghost">Ghost</Button>
-    <Button type="dashed">Dashed</Button>
-    <Button type="text">Text</Button>
+                        <Button>默认</Button>
+    <Button type="primary">主要</Button>
+    <Button type="ghost">幽灵</Button>
+    <Button type="dashed">虚线</Button>
+    <Button type="text">文字</Button>
     <br><br>
     <Button type="info">信息按钮</Button>
     <Button type="success">成功按钮</Button>
@@ -65,13 +65,13 @@
            
            <div style="" class="doc-header">
 
-      <Button type="primary" size="large">Large</Button>
-    <Button type="primary">Default</Button>
-    <Button type="primary" size="small">Small</Button>
+      <Button type="primary" size="large">大号</Button>
+    <Button type="primary">默认</Button>
+    <Button type="primary" size="small">小号</Button>
     <br><br>
-    <Button type="primary" shape="circle" size="large">Large</Button>
-    <Button type="primary" shape="circle">Default</Button>
-    <Button type="primary" shape="circle" size="small">Small</Button>
+    <Button type="primary" shape="circle" size="large">大号</Button>
+    <Button type="primary" shape="circle">默认</Button>
+    <Button type="primary" shape="circle" size="small">小号</Button>
 
             </div>
             <div style="" class="doc-content">
@@ -116,20 +116,20 @@
            
            <div style="" class="doc-header">
 
-     <Button>Default</Button>
-    <Button disabled>Default(Disabled)</Button>
+     <Button>默认</Button>
+    <Button disabled>默认(禁用)</Button>
     <br>
-    <Button type="primary">Primary</Button>
-    <Button type="primary" disabled>Primary(Disabled)</Button>
+    <Button type="primary">主要</Button>
+    <Button type="primary" disabled>主要(禁用)</Button>
     <br>
-    <Button type="ghost">Ghost</Button>
-    <Button type="ghost" disabled>Ghost(Disabled)</Button>
+    <Button type="ghost">幽灵</Button>
+    <Button type="ghost" disabled>幽灵(禁用)</Button>
     <br>
-    <Button type="dashed">Dashed</Button>
-    <Button type="dashed" disabled>Dashed(Disabled)</Button>
+    <Button type="dashed">虚线</Button>
+    <Button type="dashed" disabled>虚线(禁用)</Button>
     <br>
-    <Button type="text">Text</Button>
-    <Button type="text" disabled>Text(Disabled)</Button>
+    <Button type="text">文字</Button>
+    <Button type="text" disabled>文字(禁用)</Button>
 
             </div>
             <div style="" class="doc-content">
@@ -150,14 +150,14 @@
            
            <div style="" class="doc-header">
 
-    <Button type="primary" loading>Loading...</Button>
+    <Button type="primary" loading>加载中...</Button>
     <Button type="primary" :loading="loading" @click="toLoading">
-        <span v-if="!loading">Click me!</span>
-        <span v-else>Loading...</span>
+        <span v-if="!loading">点击我！</span>
+        <span v-else>加载中...</span>
     </Button>
     <Button type="primary" :loading="loading2" icon="checkmark-round" @click="toLoading2">
-        <span v-if="!loading2">Click me!</span>
-        <span v-else>Loading...</span>
+        <span v-if="!loading2">点击我！</span>
+        <span v-else>加载中...</span>
     </Button>
 
             </div>
@@ -189,10 +189,10 @@
         <Button disabled>明日</Button>
     </Button-group>
     <Button-group>
-        <Button type="primary">L</Button>
-        <Button>M</Button>
-        <Button type="ghost">M</Button>
-        <Button type="dashed">R</Button>
+        <Button type="primary">左</Button>
+        <Button>中</Button>
+        <Button type="ghost">中</Button>
+        <Button type="dashed">右</Button>
     </Button-group>
     <br><br>
     <h4>配合图标</h4>
@@ -244,29 +244,29 @@
     <h4>尺寸</h4>
     <br><br>
     <Button-group size="large">
-        <Button type="ghost">Large</Button>
-        <Button type="ghost">Large</Button>
+        <Button type="ghost">大号</Button>
+        <Button type="ghost">大号</Button>
     </Button-group>
     <Button-group>
-        <Button type="ghost">Default</Button>
-        <Button type="ghost">Default</Button>
+        <Button type="ghost">默认</Button>
+        <Button type="ghost">默认</Button>
     </Button-group>
     <Button-group size="small">
-        <Button type="ghost">Small</Button>
-        <Button type="ghost">Small</Button>
+        <Button type="ghost">小号</Button>
+        <Button type="ghost">小号</Button>
     </Button-group>
     <br><br>
     <Button-group size="large" shape="circle">
-        <Button type="ghost">Large</Button>
-        <Button type="ghost">Large</Button>
+        <Button type="ghost">大号</Button>
+        <Button type="ghost">大号</Button>
     </Button-group>
     <Button-group shape="circle">
-        <Button type="ghost">Default</Button>
-        <Button type="ghost">Default</Button>
+        <Button type="ghost">默认</Button>
+        <Button type="ghost">默认</Button>
     </Button-group>
     <Button-group size="small" shape="circle">
-        <Button type="ghost">Small</Button>
-        <Button type="ghost">Small</Button>
+        <Button type="ghost">小号</Button>
+        <Button type="ghost">小号</Button>
     </Button-group>
 
             </div>
